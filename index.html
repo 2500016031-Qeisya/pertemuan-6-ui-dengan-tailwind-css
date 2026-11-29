@@ -1,0 +1,435 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tailwind CSS - Qeisya Nafiza Putri</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#B9788C",
+              secondary: "#D9A8B5",
+              accent: "#EBCBD2",
+              dark: "#39272E",
+              surface: "#F9F3F4",
+              card: "#FFFFFF",
+              muted: "#927B83",
+              light: "#F9F3F4",
+              rose: "#F0DFE3",
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+
+  <body class="bg-surface text-dark">
+    <!-- Navbar -->
+    <nav
+      class="bg-white/90 backdrop-blur-md shadow-sm sticky top-0 z-50 border-b border-rose"
+    >
+      <div class="container mx-auto px-4">
+        <div class="flex items-center justify-between h-16">
+          <a href="#home" class="text-2xl font-bold text-primary tracking-wide">
+            Qeisya
+          </a>
+
+          <div class="hidden md:flex items-center gap-8">
+            <a href="#home" class="text-dark hover:text-primary transition"
+              >Home</a
+            >
+            <a href="#about" class="text-dark hover:text-primary transition"
+              >Tentang</a
+            >
+            <a href="#projects" class="text-dark hover:text-primary transition"
+              >Proyek</a
+            >
+            <a href="#contact" class="text-dark hover:text-primary transition"
+              >Kontak</a
+            >
+          </div>
+
+          <button
+            id="menu-toggle"
+            class="md:hidden text-dark p-2 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary"
+            aria-label="Buka menu navigasi"
+            aria-expanded="false"
+          >
+            <svg
+              class="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                stroke-width="2"
+                d="M4 6h16M4 12h16M4 18h16"
+              />
+            </svg>
+          </button>
+        </div>
+
+        <!-- Menu Mobile -->
+        <div id="mobile-menu" class="hidden md:hidden pb-4">
+          <a
+            href="#home"
+            class="block py-2 text-dark hover:text-primary transition"
+            >Home</a
+          >
+          <a
+            href="#about"
+            class="block py-2 text-dark hover:text-primary transition"
+            >Tentang</a
+          >
+          <a
+            href="#projects"
+            class="block py-2 text-dark hover:text-primary transition"
+            >Proyek</a
+          >
+          <a
+            href="#contact"
+            class="block py-2 text-dark hover:text-primary transition"
+            >Kontak</a
+          >
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section
+      id="home"
+      class="bg-gradient-to-br from-[#96596D] via-[#BD8999] to-[#E8C2CC] text-white overflow-hidden"
+    >
+      <div class="container mx-auto px-4 py-20 md:py-28">
+        <div class="flex flex-col md:flex-row items-center gap-12">
+          <div class="flex-1 text-center md:text-left">
+            <p
+              class="text-white/80 font-semibold mb-4 tracking-widest uppercase text-sm"
+            >
+              Halo, selamat datang!
+            </p>
+
+            <h2 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+              Saya <span class="text-white">Qeisya Nafiza Putri</span>
+            </h2>
+
+            <p class="text-lg md:text-xl text-white/85 mb-8">
+              Information Systems Student | Web Development Enthusiast
+            </p>
+
+            <div
+              class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start"
+            >
+              <a
+                href="#projects"
+                class="bg-white/20 border border-white/30 text-white px-7 py-3 rounded-lg font-semibold shadow-md hover:bg-white/30 focus:ring-4 focus:ring-white/20 active:scale-95 transition"
+              >
+                Lihat Proyek
+              </a>
+
+              <a
+                href="#contact"
+                class="border border-white/60 text-white px-7 py-3 rounded-lg font-semibold hover:bg-white/15 focus:ring-4 focus:ring-white/20 active:scale-95 transition"
+              >
+                Hubungi Saya
+              </a>
+            </div>
+          </div>
+
+          <!-- Profile Photo -->
+          <div class="flex-1 flex justify-center">
+            <div class="relative">
+              <div
+                class="absolute -inset-3 border-2 border-white/80 rounded-2xl rotate-3"
+              ></div>
+
+              <img
+                src="img/foto-qeisya.jpeg"
+                alt="Foto profil Qeisya Nafiza Putri"
+                class="relative w-64 h-80 md:w-80 md:h-[420px] object-cover object-center rounded-2xl shadow-xl border-4 border-white"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 md:py-24 bg-white">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-14">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Tentang Saya</h2>
+          <div class="w-16 h-1 bg-primary mx-auto rounded-full mb-4"></div>
+          <p class="text-muted">
+            Kenali lebih dekat tentang saya dan kemampuan yang sedang
+            dikembangkan.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-start">
+          <!-- Bio -->
+          <div>
+            <h3 class="text-2xl font-semibold text-primary mb-5">
+              Halo, saya Qeisya!
+            </h3>
+
+            <p class="text-[#715D64] leading-relaxed mb-4">
+              Saya merupakan mahasiswa Program Studi Sistem Informasi
+              Universitas Ahmad Dahlan. Saya memiliki ketertarikan pada dunia
+              teknologi informasi.
+            </p>
+
+            <p class="text-[#715D64] leading-relaxed mb-4">
+              Selama perkuliahan, saya terus belajar dan mengembangkan kemampuan
+              melalui berbagai tugas dan proyek.
+            </p>
+
+            <p class="text-[#715D64] leading-relaxed">
+              Saya juga tertarik untuk terus meningkatkan kemampuan dalam bidang
+              desain dan pengembangan sistem informasi.
+            </p>
+          </div>
+
+          <!-- Skills -->
+          <div>
+            <h3 class="text-2xl font-semibold text-primary mb-5">My Skills</h3>
+
+            <div class="flex flex-wrap gap-3">
+              <span
+                class="bg-rose text-[#754653] border border-[#E8C8D0] px-4 py-2 rounded-full font-medium hover:bg-primary hover:text-white hover:border-primary transition"
+                >HTML</span
+              >
+              <span
+                class="bg-rose text-[#754653] border border-[#E8C8D0] px-4 py-2 rounded-full font-medium hover:bg-primary hover:text-white hover:border-primary transition"
+                >CSS</span
+              >
+              <span
+                class="bg-rose text-[#754653] border border-[#E8C8D0] px-4 py-2 rounded-full font-medium hover:bg-primary hover:text-white hover:border-primary transition"
+                >JavaScript</span
+              >
+              <span
+                class="bg-rose text-[#754653] border border-[#E8C8D0] px-4 py-2 rounded-full font-medium hover:bg-primary hover:text-white hover:border-primary transition"
+                >Tailwind CSS</span
+              >
+              <span
+                class="bg-rose text-[#754653] border border-[#E8C8D0] px-4 py-2 rounded-full font-medium hover:bg-primary hover:text-white hover:border-primary transition"
+                >MySQL</span
+              >
+              <span
+                class="bg-rose text-[#754653] border border-[#E8C8D0] px-4 py-2 rounded-full font-medium hover:bg-primary hover:text-white hover:border-primary transition"
+                >Database</span
+              >
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="bg-[#F9F3F4] py-16 md:py-24">
+      <div class="container mx-auto px-4">
+        <div class="text-center mb-14">
+          <h2 class="text-3xl md:text-4xl font-bold mb-4">Proyek Saya</h2>
+          <div class="w-16 h-1 bg-primary mx-auto rounded-full mb-4"></div>
+          <p class="text-muted">
+            Beberapa proyek yang pernah saya kerjakan selama perkuliahan.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Project 1 -->
+          <div
+            class="bg-white rounded-xl border border-[#F0DFE3] overflow-hidden shadow-sm hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-[#F0DFE3] to-[#E7C4CE] flex items-center justify-center"
+            >
+              <span class="text-6xl">☕</span>
+            </div>
+
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-[#9E5D72] mb-3">JEOMAR CAFE</h3>
+              <p class="text-[#715D64] leading-relaxed mb-5">
+                Website pemesanan makanan dan minuman dengan tampilan interaktif
+                serta fitur keranjang pesanan.
+              </p>
+              <a
+                href="#contact"
+                class="inline-block bg-primary text-white px-5 py-2 rounded-lg font-semibold hover:bg-[#A56579] focus:ring-2 focus:ring-primary/20 active:scale-95 transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div
+            class="bg-white rounded-xl border border-[#F0DFE3] overflow-hidden shadow-sm hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-[#F0DFE3] to-[#E7C4CE] flex items-center justify-center"
+            >
+              <span class="text-6xl">🏥</span>
+            </div>
+
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-[#9E5D72] mb-3">
+                TNTech Medical
+              </h3>
+              <p class="text-[#715D64] leading-relaxed mb-5">
+                Perancangan sistem informasi rekam medis dan manajemen pasien
+                rumah sakit.
+              </p>
+              <a
+                href="#contact"
+                class="inline-block bg-primary text-white px-5 py-2 rounded-lg font-semibold hover:bg-[#A56579] focus:ring-2 focus:ring-primary/20 active:scale-95 transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div
+            class="bg-white rounded-xl border border-[#F0DFE3] overflow-hidden shadow-sm hover:shadow-xl hover:shadow-primary/10 hover:-translate-y-2 transition duration-300"
+          >
+            <div
+              class="h-48 bg-gradient-to-br from-[#F0DFE3] to-[#E7C4CE] flex items-center justify-center"
+            >
+              <span class="text-6xl">📊</span>
+            </div>
+
+            <div class="p-6">
+              <h3 class="text-xl font-bold text-[#9E5D72] mb-3">
+                Sistem Keuangan Sekolah
+              </h3>
+              <p class="text-[#715D64] leading-relaxed mb-5">
+                Perancangan database untuk pengelolaan data siswa, tagihan, dan
+                pembayaran sekolah.
+              </p>
+              <a
+                href="#contact"
+                class="inline-block bg-primary text-white px-5 py-2 rounded-lg font-semibold hover:bg-[#A56579] focus:ring-2 focus:ring-primary/20 active:scale-95 transition"
+              >
+                Lihat Detail
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-[#39272E] text-white py-12">
+      <div class="container mx-auto px-4">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-10">
+          <!-- Contact Info -->
+          <div>
+            <h3 class="text-xl font-bold text-[#EBCBD2] mb-4">Hubungi Saya</h3>
+            <p class="text-white/70 mb-2">Qeisya Nafiza Putri</p>
+            <p class="text-white/70 mb-2">
+              Email: 2500016031@webmail.uad.ac.id
+            </p>
+
+            <p class="text-white/70 mb-2">
+              No. HP:
+              <a
+                href="https://wa.me/6281321088930"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="hover:text-[#EBCBD2] transition"
+              >
+                0813-2108-8930
+              </a>
+            </p>
+
+            <p class="text-white/70">Yogyakarta, Indonesia</p>
+          </div>
+
+          <!-- Navigation -->
+          <div>
+            <h3 class="text-xl font-bold text-[#EBCBD2] mb-4">Navigasi</h3>
+            <ul class="space-y-2">
+              <li>
+                <a
+                  href="#home"
+                  class="text-white/70 hover:text-[#EBCBD2] transition"
+                  >Home</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#about"
+                  class="text-white/70 hover:text-[#EBCBD2] transition"
+                  >Tentang</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#projects"
+                  class="text-white/70 hover:text-[#EBCBD2] transition"
+                  >Proyek</a
+                >
+              </li>
+              <li>
+                <a
+                  href="#contact"
+                  class="text-white/70 hover:text-[#EBCBD2] transition"
+                  >Kontak</a
+                >
+              </li>
+            </ul>
+          </div>
+
+          <!-- Social Media -->
+          <div>
+            <h3 class="text-xl font-bold text-[#EBCBD2] mb-4">Media Sosial</h3>
+            <div class="flex flex-wrap gap-4">
+              <a
+                href="https://www.instagram.com/qeinfizaptri_/"
+                class="text-white/70 hover:text-[#EBCBD2] transition"
+                >Instagram</a
+              >
+              <a
+                href="https://github.com/2500016031-Qeisya"
+                class="text-white/70 hover:text-[#EBCBD2] transition"
+                >GitHub</a
+              >
+            </div>
+          </div>
+        </div>
+
+        <div class="border-t border-white/15 mt-10 pt-6 text-center">
+          <p class="text-white/50 text-sm">
+            © 2026 Qeisya Nafiza Putri. All Rights Reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Script Menu Mobile -->
+    <script>
+      const menuToggle = document.getElementById("menu-toggle");
+      const mobileMenu = document.getElementById("mobile-menu");
+
+      menuToggle.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+
+        const isExpanded = menuToggle.getAttribute("aria-expanded") === "true";
+        menuToggle.setAttribute("aria-expanded", !isExpanded);
+      });
+
+      mobileMenu.querySelectorAll("a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+          menuToggle.setAttribute("aria-expanded", "false");
+        });
+      });
+    </script>
+  </body>
+</html>
